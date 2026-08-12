@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Skill Bridge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="download.jfif" alt="Skill Bridge Logo">
+                    <div>
+                        <h1>Skill Bridge</h1>
+                        <span>CS Academic Portal</span>
+                    </div>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburgerToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinksMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container text-center">
+            <h1>Our Core Services</h1>
+            <p>Tailored academic support and resources for first-year Computer Science students.</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="grid-3">
+            
+        
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="Peer Mentorship" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Peer Mentorship</h3>
+                    <p>Connect with fellow undergraduate students for study sessions, code reviews, and group learning projects.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Peer Mentorship', 'Our Peer Mentorship program pairs first-year Computer Science students with senior undergraduates who have excelled in introductory CS coursework.\n\nKey Highlights:\n• One-on-One Debugging Assistance: Get structured guidance on locating logic errors and applying proper debugging tools.\n• Code Review Sessions: Receive constructive feedback on formatting, optimization, and adhering to university submission standards.\n• Academic & Career Guidance: Gain valuable insights on course selection, managing academic workload, and preparing for summer internships.')">Learn More</button>
+                </div>
+            </div>
+
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="Learning Paths" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Curated Learning Paths</h3>
+                    <p>Step-by-step documentation and tutorials on HTML, CSS, JavaScript, and core algorithms tailored for beginners.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Curated Learning Paths', 'These structured, self-paced learning paths are built specifically around the first-year Computer Science curriculum to bridge classroom theory and practical coding skills.\n\nWhat You Will Learn:\n• Web Foundations: Sequential modules covering HTML5 semantics, modern CSS Flexbox/Grid layouts, and pure JavaScript DOM manipulation.\n• Problem Solving: Step-by-step guides breaking down foundational algorithms, sorting logic, and basic data structures.\n• Hands-On Projects: Build real-world portfolio items including dynamic web forms, responsive web pages, and interactive utility applications.')">Learn More</button>
+                </div>
+            </div>
+
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Faculty Guidelines" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Faculty Guidelines</h3>
+                    <p>Course resources and assignment rubrics recommended directly by our university course instructors.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Faculty Guidelines', 'Access official academic documentation, course rubrics, and coding standards endorsed directly by faculty members (including course instructors Fahim Faysial, Tahir Abrar, and Adib).\n\nWhat is Included:\n• Assignment Rubrics: Transparent criteria covering code readability, semantic HTML compliance, and modular script structuring.\n• Submission Standards: Guidelines on file naming conventions, directory structures, and git workflow expectations.\n• Recommended Reading: Curated lists of textbooks, W3C specification sheets, and academic papers to supplement lecture materials.')">Learn More</button>
+                </div>
+            </div>
+
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="Coding Workshops" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Coding Workshops</h3>
+                    <p>Interactive weekend workshops focusing on vanilla JavaScript, CSS grids, and foundational backend concepts.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Coding Workshops', 'Participate in hands-on, instructor-led workshops designed to translate abstract computer science concepts into functional software builds.\n\nWorkshop Topics:\n• Modern Layout Mastery: Deep dive into responsive web design, media queries, and dynamic CSS styling without external frameworks.\n• JavaScript Deep Dives: Interactive sessions covering asynchronous JavaScript, API fetch operations, ES6+ features, and client-side storage.\n• Live Coding Sessions: Build complete, production-ready web interfaces during 2-hour guided weekend bootcamps.')">Learn More</button>
+                </div>
+            </div>
+
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Study Groups" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Study Groups</h3>
+                    <p>Organized academic circles for tackling complex algorithms, data structures, and upcoming midterms.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Study Groups', 'Join collaborative study circles designed to strengthen peer-to-peer learning and improve exam preparation in a focused environment.\n\nProgram Features:\n• Course-Specific Circles: Form small groups aligned with specific first-year CS subjects like Discrete Mathematics, Web Development, and Algorithms.\n• Exam Preparation: Solve previous exam problems, review past lecture notes, and participate in peer mock quizzes prior to midterms.\n• Shared Knowledge Base: Access community-maintained lecture summaries, cheat sheets, and algorithm visualization diagrams.')">Learn More</button>
+                </div>
+            </div>
+
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Project Portfolio" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Project Portfolio</h3>
+                    <p>Showcase your academic coding projects to peers and faculty on the official Skill Bridge digital gallery.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Project Portfolio', 'Display your coursework and personal programming projects on the official Skill Bridge student showcase directory.\n\nKey Benefits:\n• Digital Showcase: Publish dynamic web applications, layout exercises, and script modules to build an online developer presence early in your degree.\n• Peer & Faculty Feedback: Receive actionable critiques on performance, user interface design, and clean code principles.\n• Group Collaboration: Discover projects created by fellow students, fork public code repositories, and contribute to student-led software teams.')">Learn More</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br><br><br>
+
+    
+    <div id="detailsModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDetails()">&times;</span>
+            <h3 id="modalTitle">Service Title</h3>
+            <p id="modalDescription" class="details-text" style="white-space: pre-line; line-height: 1.6; text-align: left; margin-top: 15px;"></p>
+        </div>
+    </div>
+
+    
+    <section class="container text-center mb-section">
+        <div class="card card-beige cta-card">
+            <h2>Ready to Enhance Your Skills?</h2>
+            <p class="cta-text">Join the Skill Bridge community today and take control of your academic journey.</p>
+            <a href="contact.html" class="btn-main">Join Now</a>
+        </div>
+    </section>
+
+    <br><br>
+
+    
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Skill Bridge</h4>
+                <p>A university web development project created by first-year Computer Science students.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Page Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="resources.html">Resources</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Course Details</h4>
+                <p>Course: Web Development</p>
+                <p>Academic Level: UG-1</p>
+                <p>Submitted to CS Department</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+             <p>&copy; Skill Bridge Project | Built by <a href="developers.html" style="color: inherit; text-decoration: underline;">Off by One</a> group.</p>
+        </div>
+    </footer>
+
+    
+    <button id="scrollTopBtn">↑ Top</button>
+
+    
+    <script src="script.js"></script>
+    
+    
+    <script>
+        const modal = document.getElementById('detailsModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDescription = document.getElementById('modalDescription');
+
+        function openDetails(title, description) {
+            if (modal && modalTitle && modalDescription) {
+                modalTitle.innerText = title;
+                modalDescription.innerText = description;
+                modal.style.display = 'flex';
+            }
+        }
+
+        function closeDetails() {
+            if (modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                closeDetails();
+            }
+        });
+    </script>
+</body>
+</html>
